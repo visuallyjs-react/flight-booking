@@ -1,0 +1,54 @@
+
+.vjs-flight-booking {
+    text-align: center;
+    background-color: #242424;
+}
+
+.vjs-scatter-chart-point {
+    stroke-width: 2px;
+    stroke: white;
+    opacity: 0.9;
+}
+
+.vjs-chart-plot-background {
+    fill: url(#plotGradient);
+}
+
+.vjs-chart-background {
+    fill:transparent;
+}
+
+.vjs-chart-axis {
+    fill:white;
+}
+
+.vjs-chart-gridline {
+    stroke-width: 0.8px;
+    stroke: white;
+}
+
+.search-grid {
+    display: grid;
+    gap: 15px;
+    grid-template-areas: 
+        "origin date passengers"
+        "destination time range";
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.grid-origin { grid-area: origin; }
+.grid-date { grid-area: date; }
+.grid-passengers { grid-area: passengers; }
+.grid-destination { grid-area: destination; }
+.grid-time { grid-area: time; }
+.grid-range { grid-area: range; }
+
+@media (max-width: 600px) {
+    .search-grid {
+        grid-template-areas: 
+            "origin date"
+            "destination time"
+            "passengers range";
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
