@@ -54,12 +54,12 @@ function getChartOptions(yAxisField, showBaggageInMarker) {
 }
 
 const FlightChart = ({ flights, showBaggageInMarker }) => {
+    const [yAxisField, setYAxisField] = useState("durationHours");
+    const [chartOptions, setChartOptions] = useState(() => getChartOptions("durationHours", showBaggageInMarker));
+
     if (!flights || flights.length === 0) {
         return null;
     }
-
-    const [yAxisField, setYAxisField] = useState("durationHours");
-    const [chartOptions, setChartOptions] = useState(getChartOptions("durationHours", showBaggageInMarker));
 
     const handleYAxisChange = (e) => {
         const newVal = e.target.value;
